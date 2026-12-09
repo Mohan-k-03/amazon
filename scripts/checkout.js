@@ -1,6 +1,9 @@
-import { renderOrderSummary } from "./checkout/orderSummry.js";
+import {
+  renderOrderSummary,
+  updateCheckoutHeaderCount,
+} from "./checkout/orderSummry.js";
 import { renderPaymentSummary } from "./checkout/paymentsummary.js";
-// import "../data/cart-class.js";
 
+updateCheckoutHeaderCount();
 renderOrderSummary();
 renderPaymentSummary();

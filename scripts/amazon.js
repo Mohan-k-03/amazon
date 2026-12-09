@@ -41,6 +41,7 @@ products.forEach((products) => {
                     <option value="10">10</option>
                     </select>
                 </div>
+                ${products.extraInfoHTML()}
 
                 <div class="product-spacer"></div>
 
@@ -67,11 +68,15 @@ function updateCartQuantity() {
 }
 
 document.querySelector(".js-products-grid").innerHTML = productsHTML;
+updateCartQuantity();
 
 document.querySelectorAll(".js-add-to-cart").forEach((button) => {
   button.addEventListener("click", () => {
     const productId = button.dataset.productId;
-    addtoCart(productId);
+    const container = button.closest(".product-container");
+    const select = container?.querySelector(".js-select-option");
+    const quantity = Number(select?.value) || 1;
+    addtoCart(productId, quantity);
     updateCartQuantity();
   });
 });

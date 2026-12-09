@@ -2,7 +2,7 @@
 <html lang="en">
   <head>
     <link rel="stylesheet" href="styles/shared/gendral.css" />
-    <link rel="stylesheet" href="styles/pages/order.css" />
+    <link rel="stylesheet" href="styles/pages/checkout/checkout-header.css" />
     <link rel="stylesheet" href="styles/pages/checkout/checkout.css" />
     <title>Amazon/Checkout</title>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -28,7 +28,11 @@
         </div>
 
         <div class="checkout-header-middle-section">
-          Checkout(<a class="return-to-home-link" href="index.html"> 3 items</a
+          Checkout (<a
+            class="return-to-home-link js-checkout-items-count"
+            href="index.html"
+          >
+            0 items</a
           >)
         </div>
 
@@ -46,6 +50,7 @@
         <div class="payment-summary js-payment-summary"></div>
       </div>
     </div>
+    <div class="payment-modal-overlay js-payment-receipt-modal hidden"></div>
     <script type="module" src="scripts/checkout.js"></script>
   </body>
 </html>

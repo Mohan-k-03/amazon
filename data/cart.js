@@ -24,7 +24,7 @@ function saveToStorage() {
   localStorage.setItem("cart", JSON.stringify(cart));
 }
 
-export function addtoCart(productId) {
+export function addtoCart(productId, quantity = 1) {
   let matchingItem;
 
   cart.forEach((cartItem) => {
@@ -34,14 +34,38 @@ export function addtoCart(productId) {
   });
 
   if (matchingItem) {
-    matchingItem.quantity += 1;
+    matchingItem.quantity += quantity;
   } else {
     cart.push({
       productId: productId,
-      quantity: 1,
+      quantity,
       deliveryOptionId: "1",
     });
   }
+  saveToStorage();
+}
+
+export function calculateCartQuantity() {
+  let cartQuantity = 0;
+  cart.forEach((cartItem) => {
+    cartQuantity += cartItem.quantity;
+  });
+  return cartQuantity;
+}
+
+export function updateQuantity(productId, newQuantity) {
+  if (!Number.isInteger(newQuantity) || newQuantity < 1) {
+    return;
+  }
+  const matchingItem = cart.find((cartItem) => cartItem.productId === productId);
+  if (matchingItem) {
+    matchingItem.quantity = newQuantity;
+    saveToStorage();
+  }
+}
+
+export function clearCart() {
+  cart = [];
   saveToStorage();
 }
 

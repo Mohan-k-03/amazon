@@ -39,8 +39,24 @@
 }
 
 .order-date,
-.order-total {
+.order-total,
+.order-payment {
   margin-right: 45px;
+}
+
+.order-empty-state {
+  border: 1px solid rgb(222, 222, 222);
+  border-radius: 8px;
+  padding: 28px;
+  background-color: white;
+}
+
+.order-empty-link {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 16px;
+  text-decoration: none;
+  font-size: 14px;
 }
 
 .order-header-right-section {
@@ -61,7 +77,8 @@
     margin-right: 5px;
   }
   .order-date,
-  .order-total {
+  .order-total,
+  .order-payment {
     display: grid;
     grid-template-columns: auto 1fr;
     margin-right: 0;

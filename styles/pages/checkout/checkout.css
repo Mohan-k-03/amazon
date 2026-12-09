@@ -275,4 +275,323 @@ grid-template-columns: 1fr auto;
 
   margin-top: 11px;
   margin-bottom: 15px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.place-order-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.quantity-input {
+  width: 44px;
+  padding: 2px 5px;
+  border: 1px solid rgb(213, 217, 217);
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.empty-cart-container {
+  border: 1px solid rgb(222, 222, 222);
+  border-radius: 4px;
+  padding: 28px 22px;
+  background-color: white;
+}
+
+.empty-cart-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.empty-cart-subtitle {
+  font-size: 14px;
+  color: rgb(86, 89, 89);
+  margin-bottom: 16px;
+}
+
+.empty-cart-button {
+  display: inline-block;
+  padding: 8px 16px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* Demo Payment Method Selector */
+.demo-payment-section {
+  border-top: 1px solid rgb(222, 222, 222);
+  margin-top: 14px;
+  padding-top: 14px;
+}
+
+.demo-payment-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.demo-payment-heading {
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.demo-badge {
+  background-color: rgb(231, 244, 245);
+  color: rgb(0, 113, 133);
+  border: 1px solid rgb(187, 224, 228);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 10px;
+  letter-spacing: 0.3px;
+}
+
+.payment-method-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.payment-method-option {
+  border: 1px solid rgb(222, 222, 222);
+  border-radius: 6px;
+  padding: 10px;
+  background-color: white;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.payment-method-option.is-selected {
+  border-color: rgb(231, 118, 0);
+  background-color: rgb(252, 245, 238);
+}
+
+.payment-method-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.payment-method-radio {
+  margin: 0;
+  cursor: pointer;
+}
+
+.payment-method-body {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid rgb(235, 235, 235);
+}
+
+.demo-presets-label {
+  font-size: 12px;
+  color: rgb(86, 89, 89);
+  margin-bottom: 6px;
+}
+
+.demo-presets-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.demo-preset-chip {
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border: 1px solid rgb(213, 217, 217);
+  background-color: white;
+  color: rgb(33, 33, 33);
+  cursor: pointer;
+}
+
+.demo-preset-chip:hover {
+  background-color: rgb(247, 250, 250);
+  border-color: rgb(0, 113, 133);
+}
+
+.demo-card-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.demo-field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.demo-field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.demo-field-label {
+  font-size: 12px;
+  font-weight: 500;
+  color: rgb(51, 51, 51);
+}
+
+.demo-field-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 6px 8px;
+  border: 1px solid rgb(166, 166, 166);
+  border-radius: 4px;
+  font-size: 13px;
+  background-color: white;
+}
+
+.demo-field-input.has-error {
+  border-color: rgb(196, 0, 0);
+}
+
+.demo-field-error {
+  font-size: 11px;
+  color: rgb(196, 0, 0);
+}
+
+.demo-wallet-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.demo-wallet-balance {
+  font-weight: 700;
+  color: rgb(0, 118, 0);
+}
+
+.demo-wallet-balance.is-low {
+  color: rgb(196, 0, 0);
+}
+
+.demo-topup-button {
+  font-size: 12px;
+  padding: 5px 9px;
+}
+
+.demo-cod-note {
+  font-size: 13px;
+  color: rgb(86, 89, 89);
+  line-height: 1.4;
+}
+
+.payment-error-banner {
+  margin-top: 10px;
+  padding: 9px 10px;
+  border-radius: 6px;
+  border: 1px solid rgb(220, 53, 69);
+  background-color: rgb(255, 243, 243);
+  color: rgb(177, 39, 4);
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.demo-disclaimer-note {
+  font-size: 12px;
+  color: rgb(86, 89, 89);
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* Order Confirmation Receipt Modal */
+.payment-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(15, 17, 17, 0.58);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 2000;
+}
+
+.payment-modal-overlay.hidden {
+  display: none;
+}
+
+.payment-receipt-card {
+  width: 100%;
+  max-width: 440px;
+  background-color: white;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+}
+
+.receipt-status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: rgb(232, 246, 232);
+  color: rgb(0, 118, 0);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.receipt-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.receipt-subtitle {
+  font-size: 14px;
+  color: rgb(86, 89, 89);
+  margin-bottom: 16px;
+}
+
+.receipt-details-box {
+  background-color: rgb(247, 248, 248);
+  border: 1px solid rgb(222, 222, 222);
+  border-radius: 6px;
+  padding: 12px 14px;
+  margin-bottom: 18px;
+  font-size: 13px;
+}
+
+.receipt-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 5px 0;
+}
+
+.receipt-row-label {
+  color: rgb(86, 89, 89);
+}
+
+.receipt-row-value {
+  font-weight: 500;
+  text-align: right;
+  word-break: break-all;
+}
+
+.receipt-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.receipt-action-button {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+  text-decoration: none;
+  box-sizing: border-box;
 }
